@@ -1,5 +1,7 @@
 # mahjong-rl-trainer —— 上饶麻将强化学习（Suphx 特征 + PPO2）
 
+[![访客统计](https://visitor-badge.laobi.icu/badge?page_id=daydream-wjh.mahjong-rl-trainer&left_text=Visitors&logo=github)](#访客统计)
+
 > 江西上饶麻将规则的强化学习智能体。Suphx 式牌面特征编码 + stable-baselines PPO2 + 自定义 ResNet 策略网络，
 > 用「智一」专家模型做对手与示范。工程内部名为 `shangrao_mj_rl_v4_suphx_cppy`。
 
@@ -199,3 +201,14 @@ PyTorch 路线的入口是 `sbln_learning/torch_v/rl_train_ppo.py`，配置在 `
 - [ ] 清理 `training_files` 下 700 MB 训练产物，只保留汇总曲线与最优模型。
 - [ ] 为 `torch_v` 部分单独补 `torch` 依赖与运行说明（当前 `requirements.txt` 未覆盖）。
 - [ ] 补 `.gitignore`（`__pycache__/`、`*.so`、`train_log/`）、补 LICENSE。
+
+## 访客统计
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/visitor-stats/visitor-trend-dark.svg">
+  <img alt="访客趋势折线图：GitHub 官方流量统计的每日页面浏览量与独立访客数" src="docs/assets/visitor-stats/visitor-trend-light.svg" width="860">
+</picture>
+
+折线图数据来自 GitHub 官方 Traffic API：蓝线是每日页面浏览量（PV），橙线是每日独立访客数（UV，按日去重）。GitHub 只保留最近 14 天明细，[GitHub Actions 工作流](.github/workflows/visitor-stats.yml)每天把最新数据合并进[仓库内历史记录](docs/assets/visitor-stats/history.json)，再绘制成最近 30 天的趋势图（不足 30 天时展示已有全部天数）。
+
+顶部访客徽章由第三方按图片加载次数计数，与这里的 GitHub 官方流量口径不同，两者数值会有差异；徽章与图表都只与仓库页面有关。
